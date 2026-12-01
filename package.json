@@ -38,7 +38,7 @@
     "prettier": "^3.9.10",
     "replace-in-file": "^8.4.0",
     "sass": "^1.105.0",
-    "semantic-release": "^25.0.9",
+    "semantic-release": "^26.0.1",
     "stylelint": "^16.26.1",
     "stylelint-config-recess-order": "^7.7.0",
     "stylelint-config-standard-scss": "^16.0.0",
