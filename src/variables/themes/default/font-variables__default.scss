@@ -49,6 +49,9 @@
   --body-link-size-small: var(--body-small-regular-size);
   --body-link-size-regular: var(--body-regular-size);
   --body-link-size-responsive: var(--body-small-regular-size);
+  --table-body-weight: var(--body-regular-weight);
+  --table-body-size: var(--body-regular-size);
+  --table-body-line-height: var(--body-regular-line-height);
 
 @media (width < 48rem) {
   --family-default: var(--tedi-family-roboto);
@@ -99,5 +102,8 @@
   --body-link-size-small: var(--body-small-regular-size);
   --body-link-size-regular: var(--body-regular-size);
   --body-link-size-responsive: var(--body-regular-size);
+  --table-body-weight: var(--body-regular-weight);
+  --table-body-size: var(--body-regular-size);
+  --table-body-line-height: var(--body-regular-line-height);
 }
 }
